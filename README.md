@@ -11,7 +11,7 @@ I'm a **molecular and computational virologist** at **University College Dublin 
 
 ---
 
-### 🧰 Research Software
+### 🧰 Research Worfklows
 - [**A Hitchhiker's Guide to Virus Discovery**](https://github.com/ahfitzpa/hitchhikers-virus-discovery) — Modular Snakemake workflows for RNA virus discovery in Sequence Read Archive and local sequencing libraries on HPC.
 - [**CaliciTyper**](https://github.com/ahfitzpa/CaliciTyper) — Command-line genotyping of norovirus and sapovirus, with evidence-weighted recombination analysis.
 - [**BiomeSmith**](https://github.com/ahfitzpa/BiomeSmith) — Builds biome-informed mock community FASTA input for sequencing read simulators from average taxonomy and abundance profiles.
